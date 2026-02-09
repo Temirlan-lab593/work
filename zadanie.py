@@ -1,2 +1,4 @@
-def hours_to_seconds(hours):
-    return hours * 60 * 60
+def become_warrior(full_name, power):
+    title = f"{full_name} the warrior"
+    new_power = power
+    return title, new_power
