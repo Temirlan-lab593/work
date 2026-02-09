@@ -1,3 +1,2 @@
-def main():
-    print("Fantasy Quest загружается...")
-    print("Игра запущена!")
+def hours_to_seconds(hours):
+    return hours * 60 * 60
