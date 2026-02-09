@@ -1,3 +1,3 @@
-def get_title(first_name, last_name, job):
-    title = first_name + " " + last_name + " the " + job
-    return title
+def main():
+    print("Fantasy Quest загружается...")
+    print("Игра запущена!")
